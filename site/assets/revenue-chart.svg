@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 238" role="img" aria-labelledby="chart-title chart-description">
+<title id="chart-title">Xurpas and DFNN annual revenue</title>
+<desc id="chart-description">Consolidated group revenue in millions of Philippine pesos. Circles mark DFNN and squares mark Xurpas. The study includes the exact values in a table.</desc>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#e4ead9">
+<path d="M64 170.0H688" stroke="#506b59" stroke-width="1"/>
+<text x="51" y="175.0" text-anchor="end">0</text>
+<path d="M64 133.0H688" stroke="#506b59" stroke-width="1"/>
+<path d="M64 96.0H688" stroke="#506b59" stroke-width="1"/>
+<text x="51" y="101.0" text-anchor="end">500</text>
+<path d="M64 59.0H688" stroke="#506b59" stroke-width="1"/>
+<path d="M64 22.0H688" stroke="#506b59" stroke-width="1"/>
+<text x="51" y="27.0" text-anchor="end">1,000</text>
+<text x="72.0" y="196" text-anchor="middle">2021</text>
+<text x="223.0" y="196" text-anchor="middle">2022</text>
+<text x="374.0" y="196" text-anchor="middle">2023</text>
+<text x="525.0" y="196" text-anchor="middle">2024</text>
+<text x="676.0" y="196" text-anchor="middle">2025</text>
+<polyline points="72.00,90.65 223.00,35.94 374.00,24.77 525.00,83.53 676.00,133.92" fill="none" stroke="#f2cc82" stroke-width="3.5" stroke-linejoin="round"/>
+<g fill="#f2cc82"><circle cx="72.00" cy="90.65" r="4.5"/><circle cx="223.00" cy="35.94" r="4.5"/><circle cx="374.00" cy="24.77" r="4.5"/><circle cx="525.00" cy="83.53" r="4.5"/><circle cx="676.00" cy="133.92" r="4.5"/></g>
+<polyline points="72.00,138.92 223.00,136.36 374.00,142.17 525.00,142.81 676.00,139.03" fill="none" stroke="#c0dbc2" stroke-width="3.5" stroke-linejoin="round"/>
+<g fill="#c0dbc2"><rect x="68.00" y="134.92" width="8" height="8"/><rect x="219.00" y="132.36" width="8" height="8"/><rect x="370.00" y="138.17" width="8" height="8"/><rect x="521.00" y="138.81" width="8" height="8"/><rect x="672.00" y="135.03" width="8" height="8"/></g>
+<circle cx="73" cy="224" r="5" fill="#f2cc82"/><text x="87" y="230">DFNN</text>
+<rect x="160" y="219" width="10" height="10" fill="#c0dbc2"/><text x="180" y="230">Xurpas</text>
+</g></svg>
